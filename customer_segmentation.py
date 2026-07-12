@@ -2,7 +2,7 @@ import pandas as pd
 from sklearn.preprocessing import StandardScaler
 from sklearn.cluster import KMeans
 import matplotlib.pyplot as plt
-# Load Excel file
+ 
 df = pd.read_excel("Superstore.xlsx")
 
 print(df.head())
